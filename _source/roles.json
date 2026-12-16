@@ -1,7 +1,7 @@
 [
  {
-  "slug": "junior-software-engineer",
-  "title": "Junior Software Engineer (2 positions)",
+  "slug": "software-engineer",
+  "title": "Software Engineer (AI-Assisted Builder), 2 positions",
   "group": "engineering",
   "type": "Fixed-term contract, 6 months",
   "openings": 2,
@@ -9,9 +9,9 @@
    "13,000 BDT a month + Claude Pro",
    "Remote from Dhaka, 2 positions"
   ],
-  "summary": "Two junior software engineers to build web and mobile applications and add practical AI features to them. Remote from Dhaka, a 6-month contract, 13,000 BDT a month and a Claude Pro subscription, with direct training from the founder.",
-  "metaTitle": "Junior Software Engineer (2 positions): remote from Dhaka, 6-month contract",
-  "metaDescription": "Two junior software engineer roles at Sheerwater Studios for people based in Dhaka, Bangladesh. Build web and mobile apps and add AI to them. 6-month contract, 13,000 BDT a month, Claude Pro included.",
+  "summary": "Two software engineers to build web and mobile applications, games and video content with Claude and AI, add practical AI features to products, and help train our interns. Remote from Dhaka, a 6-month contract, 13,000 BDT a month and a Claude Pro subscription, with direct training from the founder.",
+  "metaTitle": "Software Engineer (AI-Assisted Builder), 2 positions: remote from Dhaka, 6-month contract",
+  "metaDescription": "Two software engineer roles at Sheerwater Studios for people based in Dhaka, Bangladesh. Build apps, games and video content with Claude and AI, and help train our interns. 6-month contract, 13,000 BDT a month, Claude Pro included.",
   "facts": [
    [
     "Type",
@@ -45,7 +45,7 @@
    },
    {
     "title": "About the role",
-    "text": "We need two junior software engineers to help us build applications and use AI in them. You start on well-scoped tasks, learn how we work, and take on more as you grow. This is a hands-on role: you will write code every week and see it ship."
+    "text": "We need two software engineers to build applications and use AI in them, and to help train our interns. You start on well-scoped tasks, learn how we work, and take on more as you grow. This is a hands-on role: you will write code every week and see it ship."
    },
    {
     "title": "We hire people who build",
@@ -56,10 +56,16 @@
     "items": [
      "Web applications and business websites, front end and back end",
      "Mobile app features and prototypes",
+     "Games, from small browser games to prototypes for larger projects",
+     "Video content made with code and AI, such as short explainers, animated product demos and training videos",
      "AI features inside products: chat assistants, search over a client's own documents, and simple agents where a person approves every action",
      "Integrations with APIs and databases, with clear, tested code",
      "Short demos and documentation so others can use what you make"
     ]
+   },
+   {
+    "title": "Training our interns",
+    "text": "Training is part of this role. Sheerwater runs a training internship, and you will help teach it: running short sessions, showing interns how you build with Claude and AI, reviewing their code and projects, and giving clear, kind feedback. The founder will train you first, so you learn how to teach well."
    },
    {
     "title": "How you will work",
@@ -67,7 +73,8 @@
      "Work through GitHub: branches, pull requests and code review",
      "Use AI coding assistants to move faster, and review and test everything they write",
      "Take a task from a short written brief to something running that you can show",
-     "Report progress and problems clearly in written English, and in regular calls"
+     "Report progress and problems clearly in written English, and in regular calls",
+     "Train and support our interns: run short sessions, review their work and help them build their first projects"
     ]
    },
    {
@@ -80,6 +87,7 @@
      "Understanding of web fundamentals: HTML, CSS, HTTP and REST APIs",
      "Working knowledge of Git and GitHub, and basic SQL or another database",
      "Curiosity about AI, and a habit of testing your work and checking claims before reporting them",
+     "Willingness to teach: you can explain what you build clearly and patiently, in English, to people who are learning",
      "A reliable internet connection and a laptop you can work on for four days a week"
     ]
    },
