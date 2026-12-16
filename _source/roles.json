@@ -1,5 +1,119 @@
 [
  {
+  "slug": "junior-software-engineer",
+  "title": "Junior Software Engineer (2 positions)",
+  "group": "engineering",
+  "type": "Fixed-term contract, 6 months",
+  "openings": 2,
+  "listFacts": [
+   "13,000 BDT a month + Claude Pro",
+   "Remote from Dhaka, 2 positions"
+  ],
+  "summary": "Two junior software engineers to build web and mobile applications and add practical AI features to them. Remote from Dhaka, a 6-month contract, 13,000 BDT a month and a Claude Pro subscription, with direct training from the founder.",
+  "metaTitle": "Junior Software Engineer (2 positions): remote from Dhaka, 6-month contract",
+  "metaDescription": "Two junior software engineer roles at Sheerwater Studios for people based in Dhaka, Bangladesh. Build web and mobile apps and add AI to them. 6-month contract, 13,000 BDT a month, Claude Pro included.",
+  "facts": [
+   [
+    "Type",
+    "Fixed-term contract, 6 months"
+   ],
+   [
+    "Location",
+    "Remote, based in Dhaka, Bangladesh"
+   ],
+   [
+    "Working pattern",
+    "4 days a week"
+   ],
+   [
+    "Salary",
+    "13,000 BDT a month, paid in taka"
+   ],
+   [
+    "Included",
+    "Claude Pro subscription"
+   ],
+   [
+    "Positions",
+    "2"
+   ]
+  ],
+  "sections": [
+   {
+    "title": "About Sheerwater Studios",
+    "text": "Sheerwater Studios is a founder-led studio in Woking, Surrey, UK. We have three teams: Consulting (on-premises, cloud and local AI infrastructure), Product (applications, business websites and games) and Training. You would join the Product team and work directly with the founder, who will train you and review your work."
+   },
+   {
+    "title": "About the role",
+    "text": "We need two junior software engineers to help us build applications and use AI in them. You start on well-scoped tasks, learn how we work, and take on more as you grow. This is a hands-on role: you will write code every week and see it ship."
+   },
+   {
+    "title": "We hire people who build",
+    "text": "The most important thing we look at is what you have built. A finished project on GitHub, even a small one, tells us more than a long CV or a list of courses. You do not need years of experience, but you do need to be someone who starts things, gets them working and can explain how. We expect you to use AI tools such as Claude every day, and to check what they produce before it goes anywhere. Sheerwater pays for your Claude Pro subscription for the length of the contract."
+   },
+   {
+    "title": "What you will build",
+    "items": [
+     "Web applications and business websites, front end and back end",
+     "Mobile app features and prototypes",
+     "AI features inside products: chat assistants, search over a client's own documents, and simple agents where a person approves every action",
+     "Integrations with APIs and databases, with clear, tested code",
+     "Short demos and documentation so others can use what you make"
+    ]
+   },
+   {
+    "title": "How you will work",
+    "items": [
+     "Work through GitHub: branches, pull requests and code review",
+     "Use AI coding assistants to move faster, and review and test everything they write",
+     "Take a task from a short written brief to something running that you can show",
+     "Report progress and problems clearly in written English, and in regular calls"
+    ]
+   },
+   {
+    "title": "Requirements",
+    "items": [
+     "Based in Dhaka, Bangladesh. Applications from outside Dhaka cannot be considered.",
+     "Good fluency in written and spoken English, as we work and hold meetings in English",
+     "A bachelor's degree, or final year finishing within six months, in computer science, software engineering or a related subject",
+     "Solid basics in Python or JavaScript/TypeScript, and at least one project you have built and can show us",
+     "Understanding of web fundamentals: HTML, CSS, HTTP and REST APIs",
+     "Working knowledge of Git and GitHub, and basic SQL or another database",
+     "Curiosity about AI, and a habit of testing your work and checking claims before reporting them",
+     "A reliable internet connection and a laptop you can work on for four days a week"
+    ]
+   },
+   {
+    "title": "Nice to have",
+    "items": [
+     "React, Next.js, Node.js, FastAPI, or Flutter/React Native",
+     "Experience calling LLM APIs or running local models (for example Ollama), or building a simple chat or document-search tool",
+     "Docker and Linux command-line basics",
+     "A GitHub portfolio, thesis or personal project you are proud of"
+    ]
+   },
+   {
+    "title": "What you get",
+    "items": [
+     "A fixed salary of 13,000 BDT a month, paid in taka",
+     "A Claude Pro subscription, paid for by Sheerwater, to use for your work",
+     "Fully remote, 4 days a week",
+     "Direct training and regular feedback from the founder",
+     "Real products to work on, and work you can add to your portfolio",
+     "Help with your CV and LinkedIn profile, and a written reference on completion if your work and conduct have earned one"
+    ]
+   },
+   {
+    "title": "How we assess",
+    "text": "We shortlist from your application and invite a few people to a short video interview in English. Then comes a paid trial task: build a small app with one AI feature, from a written brief. Every trial task is paid. We make an offer to two people."
+   },
+   {
+    "title": "The contract",
+    "text": "This is a fixed-term contract of 6 months, 4 days a week, on a fixed monthly salary. It does not guarantee ongoing employment, and we make no promise of work after it ends. Client information stays confidential, and the written agreement covers the work, salary, confidentiality and ownership of what you build."
+   }
+  ]
+ },
+ {
   "slug": "infrastructure-engineer-intern",
   "title": "Infrastructure Engineer Internship (3-Month Training Programme)",
   "group": "engineering",
